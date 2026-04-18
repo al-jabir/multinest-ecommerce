@@ -1,0 +1,246 @@
+import product1 from '../Images/product1.webp';
+import product2 from '../Images/product2.webp';
+import product3 from '../Images/product3.webp';
+import product4 from '../Images/product4.webp';
+import product5 from '../Images/product5.webp';
+import product6 from '../Images/product6.webp';
+import product7 from '../Images/product7.webp';
+import product8 from '../Images/product8.webp';
+import product9 from '../Images/product9.webp';
+
+export const products = [
+  {
+    id: 'runner-pro-01',
+    name: 'Runner Pro Knit',
+    brand: 'StrideLab',
+    category: 'Running',
+    price: 128,
+    discountPercent: 18,
+    rating: 4.8,
+    reviews: 184,
+    stock: 14,
+    featured: true,
+    colors: ['Cloud White', 'Cobalt Blue'],
+    sizes: [39, 40, 41, 42, 43],
+    tags: ['breathable', 'daily run', 'best seller'],
+    image: product1,
+    gallery: [product1, product2, product3],
+    shortDescription:
+      'Lightweight running shoe built for comfort during long city runs.',
+    description:
+      'Runner Pro Knit keeps the midsole soft and the upper breathable, so it works equally well for daily running and long walking sessions. It is the type of shoe that helps a store show why premium cushioning matters.',
+    highlights: [
+      'Engineered knit upper for airflow',
+      'Soft foam midsole for daily mileage',
+      'Rubber outsole for better street traction',
+    ],
+  },
+  {
+    id: 'street-flex-02',
+    name: 'Street Flex Low',
+    brand: 'UrbanStep',
+    category: 'Casual',
+    price: 92,
+    discountPercent: 10,
+    rating: 4.5,
+    reviews: 97,
+    stock: 22,
+    featured: true,
+    colors: ['Bone', 'Olive'],
+    sizes: [39, 40, 41, 42, 43, 44],
+    tags: ['casual', 'everyday', 'minimal'],
+    image: product2,
+    gallery: [product2, product4, product5],
+    shortDescription:
+      'Clean everyday sneaker for office, campus, and weekend use.',
+    description:
+      'Street Flex Low is designed for shoppers who want one pair that works with denim, chinos, and relaxed everyday outfits. In business terms, this is a high-frequency purchase because it solves a broad styling need.',
+    highlights: [
+      'Low-cut silhouette for everyday wear',
+      'Durable heel support',
+      'Easy to match neutral palette',
+    ],
+  },
+  {
+    id: 'trail-master-03',
+    name: 'Trail Master Grip',
+    brand: 'PeakRun',
+    category: 'Outdoor',
+    price: 148,
+    discountPercent: 15,
+    rating: 4.7,
+    reviews: 143,
+    stock: 9,
+    featured: false,
+    colors: ['Moss Green', 'Charcoal'],
+    sizes: [40, 41, 42, 43, 44],
+    tags: ['hiking', 'grip', 'outdoor'],
+    image: product3,
+    gallery: [product3, product6, product8],
+    shortDescription:
+      'Outdoor sneaker with strong grip and structured ankle support.',
+    description:
+      'Trail Master Grip targets customers who value stability and rugged traction. It helps demonstrate a different customer segment from fashion-first casual buyers.',
+    highlights: [
+      'Multi-surface grip pattern',
+      'Reinforced toe cap',
+      'Water-resistant outer layer',
+    ],
+  },
+  {
+    id: 'court-shift-04',
+    name: 'Court Shift Mid',
+    brand: 'HoopsLab',
+    category: 'Basketball',
+    price: 156,
+    discountPercent: 12,
+    rating: 4.9,
+    reviews: 211,
+    stock: 7,
+    featured: true,
+    colors: ['Crimson', 'Jet Black'],
+    sizes: [40, 41, 42, 43, 44, 45],
+    tags: ['basketball', 'ankle support', 'performance'],
+    image: product4,
+    gallery: [product4, product7, product9],
+    shortDescription:
+      'Responsive mid-top made for quick direction changes on court.',
+    description:
+      'Court Shift Mid is useful for learning because it represents a premium product with lower stock and stronger margins. That makes stock-awareness and pricing rules easier to understand.',
+    highlights: [
+      'Responsive forefoot cushioning',
+      'Mid-top collar for lateral support',
+      'High-grip court outsole',
+    ],
+  },
+  {
+    id: 'echo-lite-05',
+    name: 'Echo Lite Slip-On',
+    brand: 'EaseWalk',
+    category: 'Lifestyle',
+    price: 74,
+    discountPercent: 8,
+    rating: 4.4,
+    reviews: 88,
+    stock: 28,
+    featured: false,
+    colors: ['Sand', 'Slate'],
+    sizes: [38, 39, 40, 41, 42, 43],
+    tags: ['slip-on', 'travel', 'lightweight'],
+    image: product5,
+    gallery: [product5, product1, product8],
+    shortDescription:
+      'Flexible slip-on sneaker for travel days and light walking.',
+    description:
+      'Echo Lite Slip-On is a convenience-first product. It is useful in ecommerce examples because shoppers often decide fast when the product is easy to understand and priced accessibly.',
+    highlights: [
+      'Slip-on entry for quick wear',
+      'Soft memory foam footbed',
+      'Lightweight packing-friendly design',
+    ],
+  },
+  {
+    id: 'motion-edge-06',
+    name: 'Motion Edge Max',
+    brand: 'Velocity',
+    category: 'Running',
+    price: 134,
+    discountPercent: 20,
+    rating: 4.6,
+    reviews: 132,
+    stock: 18,
+    featured: true,
+    colors: ['Volt Lime', 'Steel Grey'],
+    sizes: [39, 40, 41, 42, 43, 44],
+    tags: ['tempo run', 'cushion', 'new'],
+    image: product6,
+    gallery: [product6, product3, product2],
+    shortDescription:
+      'High-cushion runner tuned for speed sessions and busy weeks.',
+    description:
+      'Motion Edge Max gives you a second running option in the catalog, which is important because category pages become more realistic when more than one item can match a filter.',
+    highlights: [
+      'Extra foam stack for softer landings',
+      'Breathable tongue and collar padding',
+      'Fast transition rocker shape',
+    ],
+  },
+  {
+    id: 'metro-classic-07',
+    name: 'Metro Classic Leather',
+    brand: 'Northline',
+    category: 'Casual',
+    price: 118,
+    discountPercent: 14,
+    rating: 4.7,
+    reviews: 119,
+    stock: 11,
+    featured: false,
+    colors: ['Tan', 'Deep Brown'],
+    sizes: [40, 41, 42, 43, 44],
+    tags: ['leather', 'smart casual', 'premium'],
+    image: product7,
+    gallery: [product7, product2, product4],
+    shortDescription:
+      'Premium leather sneaker for clean smart-casual styling.',
+    description:
+      'Metro Classic Leather helps show how the same store can serve another audience: buyers who want a sharper finish rather than sport-focused performance.',
+    highlights: [
+      'Leather upper with stitched panels',
+      'Cushioned insole for all-day use',
+      'Refined silhouette for dress-up looks',
+    ],
+  },
+  {
+    id: 'coast-runner-08',
+    name: 'Coast Runner Flow',
+    brand: 'BlueHarbor',
+    category: 'Lifestyle',
+    price: 86,
+    discountPercent: 9,
+    rating: 4.3,
+    reviews: 74,
+    stock: 25,
+    featured: false,
+    colors: ['Sea Blue', 'White'],
+    sizes: [38, 39, 40, 41, 42],
+    tags: ['summer', 'lightweight', 'travel'],
+    image: product8,
+    gallery: [product8, product5, product9],
+    shortDescription:
+      'Relaxed sneaker with airy comfort for warm weather use.',
+    description:
+      'Coast Runner Flow is a simple catalog product that supports filters like lifestyle, travel, and price-sensitive shopping.',
+    highlights: [
+      'Airy mesh-inspired upper',
+      'Flexible outsole for long walks',
+      'Soft neutral cushioning',
+    ],
+  },
+  {
+    id: 'summit-zoom-09',
+    name: 'Summit Zoom Elite',
+    brand: 'AeroMove',
+    category: 'Training',
+    price: 142,
+    discountPercent: 16,
+    rating: 4.8,
+    reviews: 166,
+    stock: 13,
+    featured: true,
+    colors: ['Sunburst', 'Night Navy'],
+    sizes: [39, 40, 41, 42, 43, 44],
+    tags: ['training', 'gym', 'crossfit'],
+    image: product9,
+    gallery: [product9, product6, product1],
+    shortDescription:
+      'Stable training shoe for gym, agility drills, and HIIT sessions.',
+    description:
+      'Summit Zoom Elite is helpful for business logic because it sits between running and lifestyle. That makes it a nice example when discussing search tags and related products.',
+    highlights: [
+      'Stable base for multi-direction movement',
+      'Responsive heel cushioning',
+      'Reinforced side walls for training support',
+    ],
+  },
+];
