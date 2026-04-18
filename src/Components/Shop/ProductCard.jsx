@@ -10,11 +10,11 @@ const ProductCard = ({ navigate, product }) => {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-slate-200/80 bg-white/80 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-xl">
       <div className="relative overflow-hidden bg-slate-100 p-6">
-        <span className="absolute left-4 top-4 rounded-full bg-rose-500 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white">
+        <span className="absolute left-4 top-4 z-10 rounded-full bg-rose-500 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white">
           -{product.discountPercent}%
         </span>
         <button
-          className={`absolute right-4 top-4 rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] transition ${
+          className={`absolute right-4 top-4 z-10 rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] transition ${
             isWishlisted
               ? 'bg-amber-300 text-slate-950'
               : 'bg-white/90 text-slate-700 hover:bg-white'
@@ -26,7 +26,7 @@ const ProductCard = ({ navigate, product }) => {
         </button>
         <img
           alt={product.name}
-          className="h-64 w-full object-contain transition duration-300 group-hover:scale-105"
+          className="relative z-0 h-64 w-full object-contain transition duration-300 group-hover:scale-105"
           src={product.image}
         />
       </div>
