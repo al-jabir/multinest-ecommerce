@@ -2,7 +2,7 @@ import { formatCurrency } from '../../Utils/shop';
 
 const CartSummary = ({ actionLabel, onAction, title = 'Summary', totals }) => {
   return (
-    <aside className="h-fit rounded-[2rem] border border-slate-200/80 bg-slate-950 p-6 text-white shadow-[0_24px_80px_-30px_rgba(15,23,42,0.9)]">
+    <aside className="h-fit rounded-4xl border border-slate-200/80 bg-slate-950 p-6 text-white shadow-[0_24px_80px_-30px_rgba(15,23,42,0.9)]">
       <p className="text-sm font-semibold uppercase tracking-[0.22em] text-slate-400">
         {title}
       </p>
@@ -38,7 +38,7 @@ const CartSummary = ({ actionLabel, onAction, title = 'Summary', totals }) => {
         </div>
       </div>
 
-      <div className="mt-6 rounded-[1.5rem] bg-white/5 p-4">
+      <div className="mt-6 rounded-3xl bg-white/5 p-4">
         <div className="flex items-center justify-between gap-3">
           <span className="text-base font-medium text-slate-300">Grand total</span>
           <span className="text-2xl font-bold text-white">

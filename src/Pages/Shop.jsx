@@ -25,7 +25,7 @@ const Shop = ({ navigate }) => {
 
   return (
     <div className="flex flex-col gap-8">
-      <section className="rounded-[2rem] border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
+      <section className="rounded-4xl border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
         <div className="flex flex-col gap-6">
           <div className="space-y-3">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">

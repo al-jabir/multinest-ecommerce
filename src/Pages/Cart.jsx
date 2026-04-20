@@ -25,7 +25,7 @@ const Cart = ({ navigate }) => {
   return (
     <div className="grid gap-8 xl:grid-cols-[1.4fr_0.8fr]">
       <section className="flex flex-col gap-4">
-        <div className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur sm:p-8">
+        <div className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur sm:p-8">
           <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
             Cart engine
           </p>

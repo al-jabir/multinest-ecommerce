@@ -1,6 +1,6 @@
 const EmptyState = ({ actionLabel, children, onAction, title }) => {
   return (
-    <section className="rounded-[2rem] border border-dashed border-slate-300 bg-white/70 px-6 py-12 text-center shadow-sm backdrop-blur sm:px-10">
+    <section className="rounded-4xl border border-dashed border-slate-300 bg-white/70 px-6 py-12 text-center shadow-sm backdrop-blur sm:px-10">
       <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
         Empty state
       </p>

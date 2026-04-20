@@ -26,9 +26,7 @@ function AppShell() {
   if (route.page === 'shop') {
     pageContent = <Shop navigate={navigate} />;
   } else if (route.page === 'product') {
-    pageContent = (
-      <ProductDetails navigate={navigate} productId={route.productId} />
-    );
+    pageContent = <ProductDetails navigate={navigate} productId={route.productId} />;
   } else if (route.page === 'cart') {
     pageContent = <Cart navigate={navigate} />;
   } else if (route.page === 'checkout') {
@@ -49,7 +47,7 @@ function AppShell() {
         theme="light"
       />
       <Header route={route} />
-      <main className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col gap-10 px-4 pb-16 pt-6 sm:px-6 lg:px-8">
+      <main className="mx-auto flex w-full max-w-400 flex-1 flex-col gap-10 px-4 pb-16 pt-6 sm:px-6 lg:px-8">
         {pageContent}
       </main>
       <Footer />

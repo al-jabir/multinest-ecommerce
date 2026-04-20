@@ -166,15 +166,15 @@ const Index = ({ navigate }) => {
             </div>
 
             <div className="grid gap-3 sm:grid-cols-3">
-              <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                 <p className="text-3xl font-semibold">{products.length}</p>
                 <p className="mt-1 text-sm text-slate-300">Active products</p>
               </div>
-              <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                 <p className="text-3xl font-semibold">{categories.length - 1}</p>
                 <p className="mt-1 text-sm text-slate-300">Shop categories</p>
               </div>
-              <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                 <p className="text-3xl font-semibold">{cartTotals.itemCount}</p>
                 <p className="mt-1 text-sm text-slate-300">Items in cart</p>
               </div>
@@ -182,7 +182,7 @@ const Index = ({ navigate }) => {
           </div>
 
           <div className="grid gap-4">
-            <article className="relative overflow-hidden rounded-[2.2rem] border border-white/10 bg-gradient-to-br from-amber-50 via-white to-orange-100 p-5 shadow-[0_28px_80px_-35px_rgba(249,115,22,0.55)] sm:p-7">
+            <article className="relative overflow-hidden rounded-[2.2rem] border border-white/10 bg-linear-to-br from-amber-50 via-white to-orange-100 p-5 shadow-[0_28px_80px_-35px_rgba(249,115,22,0.55)] sm:p-7">
               <div className="absolute left-5 top-5 rounded-full border border-slate-300/70 bg-white/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-700 backdrop-blur">
                 New season drop
               </div>
@@ -199,11 +199,11 @@ const Index = ({ navigate }) => {
                     cards. It helps the store feel more premium and easier to scan.
                   </p>
                 </div>
-                <div className="relative flex min-h-[280px] items-end justify-center sm:min-h-[360px]">
+                <div className="relative flex min-h-70 items-end justify-center sm:min-h-90">
                   <div className="absolute inset-6 rounded-full bg-[radial-gradient(circle,rgba(251,191,36,0.35),transparent_62%)] blur-2xl" />
                   <img
                     alt="Featured shoe render"
-                    className="relative z-10 max-h-[340px] w-full object-contain drop-shadow-[0_24px_30px_rgba(0,0,0,0.3)] sm:max-h-[390px]"
+                    className="relative z-10 max-h-85 w-full object-contain drop-shadow-[0_24px_30px_rgba(0,0,0,0.3)] sm:max-h-97.5"
                     src={heroImage}
                   />
                 </div>
@@ -244,7 +244,7 @@ const Index = ({ navigate }) => {
         </div>
       </section>
 
-      <section className="rounded-[2rem] border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
+      <section className="rounded-4xl border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
@@ -264,7 +264,7 @@ const Index = ({ navigate }) => {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-6">
           {partnerLogos.map((logo) => (
             <article
-              className="flex min-h-28 items-center justify-center rounded-[1.5rem] border border-slate-200 bg-slate-50 p-5 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg"
+              className="flex min-h-28 items-center justify-center rounded-3xl border border-slate-200 bg-slate-50 p-5 transition hover:-translate-y-1 hover:bg-white hover:shadow-lg"
               key={logo.name}
             >
               <img
@@ -278,7 +278,7 @@ const Index = ({ navigate }) => {
       </section>
 
       <section className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">
-        <div className="flex flex-col justify-center gap-5 rounded-[2rem] border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
+        <div className="flex flex-col justify-center gap-5 rounded-4xl border border-slate-200/80 bg-white/75 p-6 shadow-sm backdrop-blur sm:p-8">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
               About Section
@@ -297,7 +297,7 @@ const Index = ({ navigate }) => {
           <div className="space-y-3">
             {aboutHighlights.map((highlight) => (
               <div
-                className="rounded-[1.5rem] border border-slate-200 bg-slate-50 px-4 py-3 text-sm leading-7 text-slate-700"
+                className="rounded-3xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm leading-7 text-slate-700"
                 key={highlight}
               >
                 {highlight}
@@ -315,7 +315,7 @@ const Index = ({ navigate }) => {
         </div>
 
         <div className="grid gap-4 sm:grid-cols-[1.05fr_0.95fr]">
-          <div className="overflow-hidden rounded-[2rem] border border-white/70 bg-white shadow-xl">
+          <div className="overflow-hidden rounded-4xl border border-white/70 bg-white shadow-xl">
             <img
               alt="About lifestyle one"
               className="h-full w-full object-cover"
@@ -323,14 +323,14 @@ const Index = ({ navigate }) => {
             />
           </div>
           <div className="grid gap-4">
-            <div className="overflow-hidden rounded-[2rem] border border-white/70 bg-white shadow-xl">
+            <div className="overflow-hidden rounded-4xl border border-white/70 bg-white shadow-xl">
               <img
                 alt="About lifestyle two"
                 className="h-56 w-full object-cover"
                 src={aboutImage2}
               />
             </div>
-            <div className="overflow-hidden rounded-[2rem] border border-white/70 bg-white shadow-xl">
+            <div className="overflow-hidden rounded-4xl border border-white/70 bg-white shadow-xl">
               <img
                 alt="About lifestyle three"
                 className="h-56 w-full object-cover"
@@ -360,7 +360,7 @@ const Index = ({ navigate }) => {
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {collectionCards.map((collection) => (
             <article
-              className="group overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white/80 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-xl"
+              className="group overflow-hidden rounded-4xl border border-slate-200/80 bg-white/80 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-xl"
               key={collection.title}
             >
               <div className="relative h-80 overflow-hidden">
@@ -369,7 +369,7 @@ const Index = ({ navigate }) => {
                   className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   src={collection.image}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">
                     Collection
@@ -407,13 +407,13 @@ const Index = ({ navigate }) => {
         </div>
 
         <div className="grid gap-6 xl:grid-cols-[1.08fr_0.92fr]">
-          <article className="relative overflow-hidden rounded-[2rem] border border-slate-200/80 bg-slate-950 text-white shadow-[0_24px_80px_-30px_rgba(15,23,42,0.85)]">
+          <article className="relative overflow-hidden rounded-4xl border border-slate-200/80 bg-slate-950 text-white shadow-[0_24px_80px_-30px_rgba(15,23,42,0.85)]">
             <img
               alt={discoverCards[0].title}
-              className="h-full min-h-[360px] w-full object-cover opacity-70"
+              className="h-full min-h-90 w-full object-cover opacity-70"
               src={discoverCards[0].image}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-r from-slate-950 via-slate-950/80 to-transparent" />
             <div className="absolute inset-0 flex max-w-xl flex-col justify-end p-6 sm:p-8">
               <p className="text-sm font-semibold uppercase tracking-[0.22em] text-amber-200">
                 {discoverCards[0].kicker}
@@ -430,7 +430,7 @@ const Index = ({ navigate }) => {
           <div className="grid gap-6">
             {discoverCards.slice(1).map((card) => (
               <article
-                className="relative overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white shadow-sm"
+                className="relative overflow-hidden rounded-4xl border border-slate-200/80 bg-white shadow-sm"
                 key={card.title}
               >
                 <img
@@ -438,7 +438,7 @@ const Index = ({ navigate }) => {
                   className="h-72 w-full object-cover"
                   src={card.image}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-slate-950/80 via-slate-950/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-200">
                     {card.kicker}
@@ -475,7 +475,7 @@ const Index = ({ navigate }) => {
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {teamMembers.map((member) => (
             <article
-              className="overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white/80 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-xl"
+              className="overflow-hidden rounded-4xl border border-slate-200/80 bg-white/80 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-xl"
               key={member.name}
             >
               <div className="overflow-hidden bg-slate-100">

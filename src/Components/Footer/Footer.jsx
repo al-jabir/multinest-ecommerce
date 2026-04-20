@@ -54,7 +54,7 @@ const Footer = () => {
 
   return (
     <footer className="mt-6 border-t border-slate-200/70 bg-[linear-gradient(180deg,rgba(255,255,255,0.55),rgba(241,245,249,0.92))]">
-      <div className="mx-auto flex max-w-[1600px] flex-col gap-6 px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
+      <div className="mx-auto flex max-w-400 flex-col gap-6 px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
         <section className="overflow-hidden rounded-[2.4rem] border border-slate-200/80 bg-slate-950 text-white shadow-[0_30px_90px_-35px_rgba(15,23,42,0.95)]">
           <div className="grid gap-6 p-6 sm:p-8 xl:grid-cols-[1.05fr_0.95fr] xl:p-10">
             <div className="flex flex-col justify-between gap-6">
@@ -63,13 +63,11 @@ const Footer = () => {
                   Footer / Store Confidence
                 </p>
                 <h2 className="max-w-2xl font-serif text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-                  A better footer should close the page with trust, clarity, and
-                  direction.
+                  A better footer should close the page with trust, clarity, and direction.
                 </h2>
                 <p className="max-w-2xl text-sm leading-7 text-slate-300 sm:text-base">
-                  Instead of ending with a plain text block, this footer now
-                  behaves more like a real ecommerce footer: service promises,
-                  quick links, payment visibility, and useful store context.
+                  Instead of ending with a plain text block, this footer now behaves more like a real ecommerce footer:
+                  service promises, quick links, payment visibility, and useful store context.
                 </p>
               </div>
 
@@ -89,15 +87,15 @@ const Footer = () => {
               </div>
 
               <div className="grid gap-3 sm:grid-cols-3">
-                <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+                <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                   <p className="text-3xl font-semibold">{products.length}</p>
                   <p className="mt-1 text-sm text-slate-300">Products live</p>
                 </div>
-                <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+                <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                   <p className="text-3xl font-semibold">{categories.length - 1}</p>
                   <p className="mt-1 text-sm text-slate-300">Shop categories</p>
                 </div>
-                <div className="rounded-[1.5rem] border border-white/10 bg-white/5 p-4">
+                <div className="rounded-3xl border border-white/10 bg-white/5 p-4">
                   <p className="text-3xl font-semibold">{cartCount + wishlistCount}</p>
                   <p className="mt-1 text-sm text-slate-300">Saved interactions</p>
                 </div>
@@ -113,12 +111,8 @@ const Footer = () => {
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10">
                     <img alt={card.title} className="h-6 w-6 object-contain" src={card.icon} />
                   </div>
-                  <h3 className="mt-4 font-serif text-2xl font-semibold text-white">
-                    {card.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-7 text-slate-300">
-                    {card.description}
-                  </p>
+                  <h3 className="mt-4 font-serif text-2xl font-semibold text-white">{card.title}</h3>
+                  <p className="mt-2 text-sm leading-7 text-slate-300">{card.description}</p>
                 </article>
               ))}
             </div>
@@ -126,24 +120,19 @@ const Footer = () => {
         </section>
 
         <section className="grid gap-6 xl:grid-cols-[1.15fr_0.75fr_0.85fr_1fr]">
-          <article className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
-              Multinest
-            </p>
+          <article className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">Multinest</p>
             <h3 className="mt-3 font-serif text-3xl font-semibold text-slate-950">
               React ecommerce lab with business logic first.
             </h3>
             <p className="mt-3 max-w-xl text-sm leading-7 text-slate-600">
-              This project is structured to help you understand how catalog
-              data, cart math, wishlist state, and checkout payloads connect in
-              a real storefront flow.
+              This project is structured to help you understand how catalog data, cart math, wishlist state, and
+              checkout payloads connect in a real storefront flow.
             </p>
           </article>
 
-          <article className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
-              Quick Links
-            </p>
+          <article className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">Quick Links</p>
             <div className="mt-4 flex flex-col gap-3">
               {quickLinks.map((link) => (
                 <a
@@ -157,10 +146,8 @@ const Footer = () => {
             </div>
           </article>
 
-          <article className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
-              Learning Notes
-            </p>
+          <article className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">Learning Notes</p>
             <div className="mt-4 space-y-3 text-sm leading-7 text-slate-600">
               {learningLinks.map((item) => (
                 <p key={item}>{item}</p>
@@ -168,10 +155,8 @@ const Footer = () => {
             </div>
           </article>
 
-          <article className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
-              Payment Methods
-            </p>
+          <article className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur">
+            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">Payment Methods</p>
             <div className="mt-4 flex flex-wrap gap-3">
               {paymentIcons.map((icon, index) => (
                 <div
@@ -183,8 +168,8 @@ const Footer = () => {
               ))}
             </div>
             <p className="mt-4 text-sm leading-7 text-slate-600">
-              Clear payment visibility makes the footer feel more trustworthy
-              and more complete on real storefront screens.
+              Clear payment visibility makes the footer feel more trustworthy and more complete on real storefront
+              screens.
             </p>
           </article>
         </section>

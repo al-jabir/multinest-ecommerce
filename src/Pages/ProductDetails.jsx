@@ -45,7 +45,7 @@ const ProductDetails = ({ navigate, productId }) => {
 
   return (
     <div className="flex flex-col gap-10">
-      <section className="grid gap-8 rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur lg:grid-cols-[1fr_1fr] lg:p-8">
+      <section className="grid gap-8 rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur lg:grid-cols-[1fr_1fr] lg:p-8">
         <div className="space-y-4">
           <div className="overflow-hidden rounded-[1.75rem] bg-slate-100 p-6">
             <img

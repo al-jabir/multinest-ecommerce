@@ -50,7 +50,7 @@ const Checkout = ({ navigate }) => {
 
   if (placedOrder) {
     return (
-      <section className="rounded-[2rem] border border-emerald-200 bg-emerald-50 p-8 shadow-sm">
+      <section className="rounded-4xl border border-emerald-200 bg-emerald-50 p-8 shadow-sm">
         <p className="text-sm font-semibold uppercase tracking-[0.22em] text-emerald-700">
           Order placed
         </p>
@@ -110,7 +110,7 @@ const Checkout = ({ navigate }) => {
 
   return (
     <div className="grid gap-8 xl:grid-cols-[1.2fr_0.8fr]">
-      <section className="rounded-[2rem] border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur sm:p-8">
+      <section className="rounded-4xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur sm:p-8">
         <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-700">
           Checkout
         </p>
